@@ -1,0 +1,1 @@
+print("IoT Server running inside Docker ✔")
